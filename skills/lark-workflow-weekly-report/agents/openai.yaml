@@ -1,0 +1,4 @@
+interface:
+  display_name: "飞书技术周报"
+  short_description: "汇总多种编码 Agent 的本周工作证据并维护飞书技术周报文档"
+  default_prompt: "Use $lark-workflow-weekly-report to collect this week's coding-agent work, synthesize an evidence-backed Chinese technical weekly report, and write or update it in Lark Docs."
